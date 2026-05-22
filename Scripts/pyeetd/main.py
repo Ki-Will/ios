@@ -16,6 +16,8 @@ import re
 from dataclasses import dataclass
 from enum import Enum
 
+import utils.transport
+import utils.session
 OS_PROCESSES = {
     "ecosystemanalyticsd"
     "com.apple.ecosystemd",
