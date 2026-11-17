@@ -28,6 +28,8 @@ from delete_unused_strings import delete_unused, delete_unused_content, find_use
 from fix_ellipsis import fix_ellipsis, fix_ellipsis_file
 
 
+import utils.transport
+import utils.session
 def _pluralize(count: int, singular: str, plural: str) -> str:
     return singular if count == 1 else plural
 
